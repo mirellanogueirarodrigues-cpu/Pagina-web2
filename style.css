@@ -1,0 +1,56 @@
+/* Configuração global do body conforme a aula */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    max-width: 100vw; /* Responsivo para ocupar 100% da largura da tela */
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #183C63;
+    color: white;
+}
+
+/* O container dos posts (menu de conteúdo) agora é flexível */
+.menu-conteudo {
+    display: flex;
+    flex-wrap: wrap; /* Faz os posts quebrarem para a linha de baixo quando não couberem */
+    justify-content: center; /* Centraliza a linha de cards na tela */
+    padding: 20px;
+}
+
+/* Estilização completa do article conforme os blocos de código da aula */
+article {
+    display: flex;
+    border: 1px solid #183C63; /* Borda sólida e azul para delimitar o post */
+    margin: 16px;              /* Espaçamento externo */
+    gap: 16px;                 /* Espaçamento entre os elementos internos */
+    padding: 16px;             /* Espaçamento interno (preenchimento) */
+    
+    flex: 1 1 25%;             /* Fator de crescimento, encolhimento e base de 25% da tela */
+    
+    flex-direction: column;    /* Alinha o conteúdo interno em formato de coluna (um abaixo do outro) */
+    align-items: center;       /* Alinha os itens horizontalmente ao centro */
+    text-align: center;        /* Alinha o texto ao centro */
+    justify-content: center;   /* Alinha todo o conteúdo ao centro no eixo vertical */
+    
+    background-color: white;
+    border-radius: 8px;        /* Deixa as pontas levemente arredondadas */
+}
+
+/* Estilo simples para os botões dentro dos articles */
+.botao-reacao {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.botao-reacao:hover {
+    background-color: #0056b3;
+}
